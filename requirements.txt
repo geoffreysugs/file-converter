@@ -1,0 +1,14 @@
+customtkinter
+tkinterdnd2
+pillow
+pillow-heif
+pymupdf
+pdf2docx
+imageio-ffmpeg
+pywin32
+msoffcrypto-tool
+astropy
+tifffile
+imagecodecs
+xisf
+rawpy
